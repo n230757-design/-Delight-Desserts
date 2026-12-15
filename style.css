@@ -1,127 +1,144 @@
-body {
-    margin: 0;
-    font-family: Arial;
-    background: #fff8f5;
-    color: #493333;
+
+/* Delight Desserts - existing pink and cream theme, extended for Lab Task 1 */
+:root {
+    --primary: #d65c78;
+    --accent: #a33d55;
+    --background: #fff8f5;
+    --text: #493333;
+    --surface: #ffffff;
+    --hero: #ffe5e5;
+    --shadow: rgba(73, 51, 51, 0.13);
 }
 
-nav {
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 18px;
     padding: 15px 8%;
-    background: white;
+    background: var(--surface);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 10px var(--shadow);
 }
 
-nav h2 {
-    color: #d65c78;
-}
-
-nav a {
-    text-decoration: none;
-    color: #493333;
-    margin: 12px;
-}
-
-nav a:hover {
-    color: #d65c78;
-}
+.logo { color: var(--primary); margin: 0; white-space: nowrap; }
+.nav-links, .nav-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--text); }
+nav a:hover, .social-links a:hover { color: var(--primary); }
+#cart-count { font-weight: bold; color: var(--accent); white-space: nowrap; }
 
 .home {
     display: flex;
     align-items: center;
     justify-content: space-around;
+    gap: 35px;
     padding: 70px 8%;
-    background: #ffe5e5;
+    background: var(--hero);
 }
+.hero-content { max-width: 540px; }
+.eyebrow { color: var(--accent); font-weight: bold; letter-spacing: 2px; }
+.greeting { color: var(--primary); font-weight: bold; }
+.home h1 { font-size: 45px; line-height: 1.15; color: var(--accent); }
+.home img { width: min(350px, 100%); border-radius: 20px; box-shadow: 0 8px 22px var(--shadow); }
 
-.home h1 {
-    font-size: 45px;
-    color: #a33d55;
-}
-
-.home img {
-    width: 350px;
-    border-radius: 20px;
-}
-
-.btn {
+.btn, button {
     display: inline-block;
-    background: #d65c78;
+    background: var(--primary);
     color: white;
     padding: 12px 20px;
     text-decoration: none;
-    border-radius: 8px;
-}
-
-section {
-    text-align: center;
-    padding: 50px 8%;
-}
-
-section h2 {
-    color: #a33d55;
-    font-size: 30px;
-}
-
-.cards {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-}
-
-.card {
-    background: white;
-    width: 230px;
-    padding: 15px;
-    border-radius: 15px;
-    box-shadow: 0 3px 10px #ddd;
-}
-
-.card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.card p {
-    color: #d65c78;
-    font-weight: bold;
-}
-
-button {
-    background: #d65c78;
-    color: white;
     border: none;
-    padding: 12px 20px;
     border-radius: 8px;
     cursor: pointer;
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+.btn:hover, button:hover { background: var(--accent); transform: translateY(-2px); box-shadow: 0 5px 12px var(--shadow); }
+.small-btn { padding: 8px 12px; }
+
+section { text-align: center; padding: 50px 8%; scroll-margin-top: 85px; }
+section h2 { color: var(--accent); font-size: 30px; }
+.section-intro { max-width: 750px; margin: 0 auto 25px; }
+
+.about-columns { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; text-align: left; }
+.info-panel { background: var(--surface); padding: 20px 28px; border-radius: 15px; box-shadow: 0 3px 10px var(--shadow); flex: 1 1 280px; max-width: 480px; }
+.info-panel h3 { color: var(--primary); }
+
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px; }
+.card { background: var(--surface); padding: 15px; border-radius: 15px; box-shadow: 0 3px 10px var(--shadow); transition: transform 0.25s, box-shadow 0.25s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 9px 20px var(--shadow); }
+.card img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.card h3 { margin-bottom: 5px; }
+.price { color: var(--primary); font-weight: bold; }
+.card button { margin-bottom: 5px; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; max-width: 750px; margin: 0 auto; border-collapse: collapse; background: var(--surface); }
+caption { font-weight: bold; padding: 10px; color: var(--accent); }
+th, td { border: 1px solid #e5b9c2; padding: 12px; text-align: center; }
+th { background: var(--hero); }
+.note { font-size: 0.9rem; }
+
+.map-frame { max-width: 750px; margin: auto; }
+iframe { width: 100%; height: 300px; border: 0; border-radius: 12px; }
+
+form { max-width: 550px; margin: 25px auto; text-align: left; }
+.form-group { margin-bottom: 15px; }
+label { display: block; font-weight: bold; margin-bottom: 5px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #d9aab4; border-radius: 8px; font: inherit; background: var(--surface); color: var(--text); }
+.error { display: block; color: #c62828; min-height: 18px; }
+.status-message { color: var(--accent); font-weight: bold; min-height: 24px; }
+.social-links { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
+.social-links a, .footer-link { color: inherit; }
+
+footer { background: var(--accent); color: white; text-align: center; padding: 18px; }
+footer p { margin: 5px; }
+
+#back-to-top {
+    display: none;
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 22px;
+    padding: 0;
+    z-index: 20;
 }
 
-footer {
-    background: #a33d55;
-    color: white;
-    text-align: center;
-    padding: 15px;
+body.dark {
+    --background: #211b1d;
+    --text: #f8e9ed;
+    --surface: #33272b;
+    --hero: #493039;
+    --shadow: rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 800px) {
+    .navbar { flex-direction: column; }
+    .nav-links, .nav-actions { justify-content: center; }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
-    nav {
-        flex-direction: column;
-    }
-
-    .home {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .home h1 {
-        font-size: 32px;
-    }
-
-    .home img {
-        width: 100%;
-    }
+    .home { flex-direction: column; padding: 45px 7%; }
+    .home h1 { font-size: 32px; }
+    .home img { width: 100%; }
+    section { padding: 40px 6%; }
+    .cards { grid-template-columns: 1fr; }
+    .nav-links { gap: 10px; }
 }
