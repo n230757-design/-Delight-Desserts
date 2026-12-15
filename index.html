@@ -1,73 +1,145 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sweet Treats</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delight Desserts | Making Sweet Moments Special</title>
+    <link rel="icon" href="Assets/cake.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-
-    <nav>
-        <h2>Delight Desserts.</h2>
-        <div>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#work">My Work</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
-
-    <section class="home" id="home">
-        <div>
-            <p>WELCOME TO MY BAKERY</p>
-            <h1>Making Sweet<br>Moments Special!</h1>
-            <p>Beautiful cakes and delicious treats made with love.</p>
-            <a href="#work" class="btn">Explore My Work</a>
-        </div>
-
-        <img src="Assets/cake.jpg" alt="Butterscotch Cake">
-    </section>
-
-    <section id="about">
-        <h2>About Us</h2>
-        <p>Welcome to Sweet Treats! We create beautiful cakes,
-        cupcakes and desserts for every special occasion.</p>
-    </section>
-
-    <section id="work">
-        <h2>My Special Creations</h2>
-
-        <div class="cards">
-            <div class="card">
-                <img src="Assets/images.jpg" alt="chocolate cake">
-                <h3>Chocolate Cake</h3>
-                <p>₹500</p>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Delight Desserts.</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Our Desserts</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#find-us">Find Us</a>
+                <a href="#contact">Contact</a>
             </div>
-
-            <div class="card">
-                <img src="Assets/VanillaCupcakes2.jpg" alt="Cupcakes">
-                <h3>Vanilla Cupcakes</h3>
-                <p>₹250</p>
+            <div class="nav-actions">
+                <span id="cart-count" aria-live="polite">Cart (0)</span>
+                <button id="theme-toggle" type="button" class="small-btn">🌙 Theme</button>
             </div>
+        </nav>
+    </header>
 
-            <div class="card">
-                <img src="Assets/strawberrycake image.jpg" alt="Strawberry Cake">
-                <h3>Strawberry Cake</h3>
-                <p>₹450</p>
+    <main>
+        <section class="home" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO OUR BAKERY</p>
+                <p id="greeting" class="greeting">Freshly made happiness is waiting for you!</p>
+                <h1>Making Sweet<br>Moments Special!</h1>
+                <p>Beautiful cakes and delicious treats made with love.</p>
+                <a href="#work" class="btn">Explore Our Desserts</a>
             </div>
-        </div>
-    </section>
+            <img src="Assets/cake.jpg" alt="Beautiful butterscotch cake from Delight Desserts">
+        </section>
 
-    <section id="contact">
-        <h2>Let's Connect!</h2>
-        <p>Email: sweettreats@gmail.com</p>
-        <button onclick="contact()">Contact Us</button>
-    </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p class="section-intro">Welcome to Delight Desserts! We create beautiful cakes, cupcakes and desserts for every special occasion. Every treat is prepared with care to make your celebrations sweeter.</p>
+            <div class="about-columns">
+                <div class="info-panel">
+                    <h3>Why Choose Us?</h3>
+                    <ul>
+                        <li>Freshly prepared desserts</li>
+                        <li>Quality ingredients</li>
+                        <li>Beautiful designs for special occasions</li>
+                        <li>Delicious treats at friendly prices</li>
+                    </ul>
+                </div>
+                <div class="info-panel">
+                    <h3>How It Works</h3>
+                    <ol>
+                        <li>Choose your favourite dessert.</li>
+                        <li>Add it to your cart and send an enquiry.</li>
+                        <li>We will contact you to discuss your order.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <h2>My Special Creations</h2>
+            <p class="section-intro">Explore some of our favourite sweet creations.</p>
+            <div class="cards" id="product-list">
+                <!-- Product cards are added here using the JavaScript product array. -->
+            </div>
+            <p id="cart-message" class="status-message" aria-live="polite"></p>
+        </section>
+
+        <section id="pricing">
+            <h2>Our Price Guide</h2>
+            <p class="section-intro">A quick guide to some popular dessert prices.</p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Delight Desserts - Sample Price List</caption>
+                    <thead>
+                        <tr><th scope="col">Dessert</th><th scope="col">Size / Quantity</th><th scope="col">Price</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Chocolate Cake</td><td>1 kg</td><td>₹500</td></tr>
+                        <tr><td>Vanilla Cupcakes</td><td>6 pieces</td><td>₹250</td></tr>
+                        <tr><td>Strawberry Cake</td><td>1 kg</td><td>₹450</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="note">Prices are sample prices and can vary depending on size and customisation.</p>
+        </section>
+
+        <section id="find-us">
+            <h2>Find Us</h2>
+            <p class="section-intro">Visit our location or contact us to ask about an order.</p>
+            <div class="map-frame">
+                <iframe
+                    title="Map showing a search for bakeries"
+                    src="https://www.google.com/maps?q=bakeries&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Let's Connect!</h2>
+            <p>Email: <a href="mailto:delightdesserts@gmail.com">delightdesserts@gmail.com</a></p>
+            <form id="enquiry-form" novalidate>
+                <div class="form-group">
+                    <label for="customer-name">Your Name</label>
+                    <input type="text" id="customer-name" name="name" placeholder="Enter your name">
+                    <small class="error" id="name-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" name="email" placeholder="Enter your email">
+                    <small class="error" id="email-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="customer-message">Your Message</label>
+                    <textarea id="customer-message" name="message" rows="4" placeholder="Tell us what dessert you are interested in"></textarea>
+                    <small class="error" id="message-error"></small>
+                </div>
+                <button type="submit">Send Enquiry</button>
+                <p id="form-message" class="status-message" aria-live="polite"></p>
+            </form>
+            <div class="social-links">
+                <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                <a class="external-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="external-link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2026 Sweet Treats. All Rights Reserved.</p>
+        <p>Delight Desserts - Making every celebration sweeter.</p>
+        <p>© <span id="current-year"></span> Delight Desserts. All Rights Reserved.</p>
+        <a href="#home" class="footer-link">Back to Top</a>
     </footer>
 
-    <script src="script.js"></script>
-
+    <button id="back-to-top" type="button" aria-label="Back to top">↑</button>
 </body>
 </html>
