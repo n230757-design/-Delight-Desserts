@@ -3,23 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Delight Desserts | Making Sweet Moments Special</title>
+
     <link rel="icon" href="Assets/cake.jpg" type="image/jpeg">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style1.css">
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .lab2-media {
+            margin-top: 25px;
+        }
+
+        .media-panel {
+            background: #ffffff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        .media-panel iframe,
+        .media-panel video {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        .media-panel audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .media-panel iframe {
+            aspect-ratio: 16 / 9;
+            border: 0;
+        }
+    </style>
+
+    <!-- External JavaScript -->
+    <script src="js/script1.js" defer></script>
 </head>
+
 <body>
+
     <header>
         <nav class="navbar">
             <h2 class="logo">Delight Desserts.</h2>
+
             <div class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#work">Our Desserts</a>
                 <a href="#pricing">Pricing</a>
+                <a href="#media">Media</a>
                 <a href="#find-us">Find Us</a>
                 <a href="#contact">Contact</a>
             </div>
+
             <div class="nav-actions">
                 <span id="cart-count" aria-live="polite">Cart (0)</span>
                 <button id="theme-toggle" type="button" class="small-btn">🌙 Theme</button>
@@ -28,21 +80,37 @@
     </header>
 
     <main>
+
         <section class="home" id="home">
             <div class="hero-content">
                 <p class="eyebrow">WELCOME TO OUR BAKERY</p>
-                <p id="greeting" class="greeting">Freshly made happiness is waiting for you!</p>
+
+                <p id="greeting" class="greeting">
+                    Freshly made happiness is waiting for you!
+                </p>
+
                 <h1>Making Sweet<br>Moments Special!</h1>
+
                 <p>Beautiful cakes and delicious treats made with love.</p>
+
                 <a href="#work" class="btn">Explore Our Desserts</a>
             </div>
-            <img src="Assets/cake.jpg" alt="Beautiful butterscotch cake from Delight Desserts">
+
+            <img src="Assets/cake.jpg"
+                 alt="Beautiful butterscotch cake from Delight Desserts">
         </section>
 
         <section id="about">
             <h2>About Us</h2>
-            <p class="section-intro">Welcome to Delight Desserts! We create beautiful cakes, cupcakes and desserts for every special occasion. Every treat is prepared with care to make your celebrations sweeter.</p>
+
+            <p class="section-intro">
+                Welcome to Delight Desserts! We create beautiful cakes,
+                cupcakes and desserts for every special occasion.
+                Every treat is prepared with care to make your celebrations sweeter.
+            </p>
+
             <div class="about-columns">
+
                 <div class="info-panel">
                     <h3>Why Choose Us?</h3>
                     <ul>
@@ -52,6 +120,7 @@
                         <li>Delicious treats at friendly prices</li>
                     </ul>
                 </div>
+
                 <div class="info-panel">
                     <h3>How It Works</h3>
                     <ol>
@@ -60,40 +129,149 @@
                         <li>We will contact you to discuss your order.</li>
                     </ol>
                 </div>
+
             </div>
         </section>
 
         <section id="work">
             <h2>My Special Creations</h2>
-            <p class="section-intro">Explore some of our favourite sweet creations.</p>
+
+            <p class="section-intro">
+                Explore some of our favourite sweet creations.
+            </p>
+
             <div class="cards" id="product-list">
                 <!-- Product cards are added here using the JavaScript product array. -->
             </div>
+
             <p id="cart-message" class="status-message" aria-live="polite"></p>
         </section>
 
         <section id="pricing">
             <h2>Our Price Guide</h2>
-            <p class="section-intro">A quick guide to some popular dessert prices.</p>
+
+            <p class="section-intro">
+                A quick guide to some popular dessert prices.
+            </p>
+
             <div class="table-wrap">
                 <table>
                     <caption>Delight Desserts - Sample Price List</caption>
+
                     <thead>
-                        <tr><th scope="col">Dessert</th><th scope="col">Size / Quantity</th><th scope="col">Price</th></tr>
+                        <tr>
+                            <th scope="col">Dessert</th>
+                            <th scope="col">Size / Quantity</th>
+                            <th scope="col">Price</th>
+                        </tr>
                     </thead>
+
                     <tbody>
-                        <tr><td>Chocolate Cake</td><td>1 kg</td><td>₹500</td></tr>
-                        <tr><td>Vanilla Cupcakes</td><td>6 pieces</td><td>₹250</td></tr>
-                        <tr><td>Strawberry Cake</td><td>1 kg</td><td>₹450</td></tr>
+                        <tr>
+                            <td>Chocolate Cake</td>
+                            <td>1 kg</td>
+                            <td>₹500</td>
+                        </tr>
+
+                        <tr>
+                            <td>Vanilla Cupcakes</td>
+                            <td>6 pieces</td>
+                            <td>₹250</td>
+                        </tr>
+
+                        <tr>
+                            <td>Strawberry Cake</td>
+                            <td>1 kg</td>
+                            <td>₹450</td>
+                        </tr>
                     </tbody>
                 </table>
             </div>
-            <p class="note">Prices are sample prices and can vary depending on size and customisation.</p>
+
+            <p class="note">
+                Prices are sample prices and can vary depending on size and customisation.
+            </p>
+        </section>
+
+        <!-- Lab 2 Media Section -->
+        <section id="media">
+            <h2>Our Bakery Media</h2>
+
+            <p class="section-intro">
+                Enjoy our bakery music, cake-making video and baking inspiration.
+            </p>
+
+            <div class="media-panel">
+                <h3>
+                    <i class="fa-solid fa-music"></i>
+                    Bakery Background Music
+                </h3>
+
+                <p>Listen to our bakery music whenever you like.</p>
+
+                <audio id="backgroundMusic" controls>
+                    <source src="Audio/Inaammusic.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+
+                <button id="musicButton" type="button">
+                    Turn Music On / Off
+                </button>
+            </div>
+
+            <div class="media-panel">
+                <h3>
+                    <i class="fa-solid fa-video"></i>
+                    Cake Decorating Video
+                </h3>
+
+                <video controls poster="Assets/cake.jpg">
+                    <source src="Video/Cakevideo.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+
+                <p>Watch a video about decorating delicious cakes.</p>
+            </div>
+
+            <div class="media-panel">
+                <h3>
+                    <i class="fa-brands fa-youtube"></i>
+                    Baking Inspiration
+                </h3>
+
+                <p>Watch a YouTube video related to cake making.</p>
+
+                <iframe
+    src="https://www.youtube.com/embed/50IHo5KM8_w"
+    title="Delight Desserts YouTube Video"
+    loading="lazy"
+    allowfullscreen>
+</iframe>
+            </div>
+
+            <!-- Inline CSS demonstration -->
+            <p style="color: #d65c78; font-weight: bold; text-align: center;">
+                Fresh desserts make every moment sweeter!
+            </p>
+
+            <!-- Inline JavaScript demonstration -->
+            <button type="button" onclick="alert('Thank you for visiting Delight Desserts!')">
+                Click for a Sweet Message
+            </button>
+
+            <!-- Internal JavaScript demonstration -->
+            <button type="button" onclick="showBakeryTip()">
+                Get a Baking Tip
+            </button>
         </section>
 
         <section id="find-us">
             <h2>Find Us</h2>
-            <p class="section-intro">Visit our location or contact us to ask about an order.</p>
+
+            <p class="section-intro">
+                Visit our location or contact us to ask about an order.
+            </p>
+
             <div class="map-frame">
                 <iframe
                     title="Map showing a search for bakeries"
@@ -106,40 +284,106 @@
 
         <section id="contact">
             <h2>Let's Connect!</h2>
-            <p>Email: <a href="mailto:delightdesserts@gmail.com">delightdesserts@gmail.com</a></p>
+
+            <p>
+                Email:
+                <a href="mailto:delightdesserts@gmail.com">
+                    delightdesserts@gmail.com
+                </a>
+            </p>
+
+            <!-- Custom order prompt button -->
+            <button id="custom-order" type="button">
+                Personalise Your Enquiry
+            </button>
+
             <form id="enquiry-form" novalidate>
+
                 <div class="form-group">
                     <label for="customer-name">Your Name</label>
-                    <input type="text" id="customer-name" name="name" placeholder="Enter your name">
+
+                    <input type="text"
+                           id="customer-name"
+                           name="name"
+                           placeholder="Enter your name">
+
                     <small class="error" id="name-error"></small>
                 </div>
+
                 <div class="form-group">
                     <label for="customer-email">Email Address</label>
-                    <input type="email" id="customer-email" name="email" placeholder="Enter your email">
+
+                    <input type="email"
+                           id="customer-email"
+                           name="email"
+                           placeholder="Enter your email">
+
                     <small class="error" id="email-error"></small>
                 </div>
+
                 <div class="form-group">
                     <label for="customer-message">Your Message</label>
-                    <textarea id="customer-message" name="message" rows="4" placeholder="Tell us what dessert you are interested in"></textarea>
+
+                    <textarea id="customer-message"
+                              name="message"
+                              rows="4"
+                              placeholder="Tell us what dessert you are interested in"></textarea>
+
                     <small class="error" id="message-error"></small>
                 </div>
+
                 <button type="submit">Send Enquiry</button>
-                <p id="form-message" class="status-message" aria-live="polite"></p>
+
+                <p id="form-message"
+                   class="status-message"
+                   aria-live="polite">
+                </p>
+
             </form>
+
             <div class="social-links">
-                <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-                <a class="external-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-                <a class="external-link" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a class="external-link"
+                   href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener">Instagram</a>
+
+                <a class="external-link"
+                   href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener">LinkedIn</a>
+
+                <a class="external-link"
+                   href="https://github.com/"
+                   target="_blank"
+                   rel="noopener">GitHub</a>
             </div>
         </section>
+
     </main>
 
     <footer>
         <p>Delight Desserts - Making every celebration sweeter.</p>
-        <p>© <span id="current-year"></span> Delight Desserts. All Rights Reserved.</p>
+
+        <p>
+            © <span id="current-year"></span>
+            Delight Desserts. All Rights Reserved.
+        </p>
+
         <a href="#home" class="footer-link">Back to Top</a>
     </footer>
 
-    <button id="back-to-top" type="button" aria-label="Back to top">↑</button>
+    <button id="back-to-top"
+            type="button"
+            aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- Internal JavaScript -->
+    <script>
+        function showBakeryTip() {
+            alert("Baking Tip: Always use fresh ingredients for delicious cakes!");
+        }
+    </script>
+
 </body>
 </html>
