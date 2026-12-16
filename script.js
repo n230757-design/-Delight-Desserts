@@ -166,3 +166,57 @@ document.querySelectorAll(".external-link").forEach(function (link) {
 window.addEventListener("load", function () {
     alert("Welcome to Delight Desserts! Thank you for visiting.");
 });
+// Prompt interaction for custom dessert enquiries
+document.getElementById("custom-order").addEventListener("click", function () {
+    const dessert = prompt("Which dessert would you like to order?");
+
+    if (dessert === null) {
+        return;
+    }
+
+    if (dessert.trim() === "") {
+        alert("Please enter a dessert name.");
+        return;
+    }
+
+    document.getElementById("customer-message").value =
+        "I would like to enquire about " + dessert.trim() + ".";
+});
+
+// User-controlled background music
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+musicButton.addEventListener("click", function () {
+    if (music.paused) {
+        music.play().then(function () {
+            musicButton.textContent = "Turn Music Off";
+        }).catch(function () {
+            alert("Please check your audio file.");
+        });
+    } else {
+        music.pause();
+        musicButton.textContent = "Turn Music On";
+    }
+});
+
+// Confirmation before submitting an enquiry
+document.getElementById("enquiry-form").addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customer-name").value.trim();
+    const email = document.getElementById("customer-email").value.trim();
+    const message = document.getElementById("customer-message").value.trim();
+
+    if (name.length < 3 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 10) {
+        alert("Please enter valid details in all fields.");
+        return;
+    }
+
+    if (confirm("Are you sure you want to submit your enquiry?")) {
+        document.getElementById("form-message").textContent =
+            "Thank you, " + name + "! Your enquiry was checked successfully.";
+        alert("Enquiry submitted successfully!");
+        this.reset();
+    }
+});
